@@ -53,7 +53,7 @@ src/
 └── assets/                  # portrait, project screenshots (WebP) and the header font
 public/
 ├── Garv_Agarwal_Resume.pdf  # resume served by the Resume buttons
-├── og-image.png             # link-preview image
+├── og-image.jpg             # link-preview image
 ├── sitemap.xml              # page list for search engines
 └── favicon.svg
 ```
