@@ -3,10 +3,7 @@ import react from '@vitejs/plugin-react';
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  // Set base to repository name so asset paths work on GitHub Pages
+  // The site is served from garv999.github.io/Portfolio/, so assets need this base path.
   base: '/Portfolio/',
   plugins: [react()],
-  optimizeDeps: {
-    exclude: ['lucide-react'],
-  },
 });

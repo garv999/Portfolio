@@ -1,47 +1,21 @@
-import { useState } from 'react';
-import { AnimatePresence } from 'framer-motion';
-import LivingBackground from './components/CosmicBackground';
-import { 
-  Navbar, Hero, About, TechStack, Projects, TechMarquee, 
-  Experience, Education, Certifications, Achievement, 
-  Contact, Footer 
-} from './components/Sections';
-import { ModernCursor, LoadingScreen } from './components/UIElements';
+import { lazy, Suspense } from 'react';
+import { Home } from './components/Home';
+import { ThemeToggle } from './components/ThemeToggle';
+import { CommandMenu } from './effects/CommandMenu';
+import { useRoute, useTheme } from './hooks';
 
-function App() {
-  const [isLoading, setIsLoading] = useState(true);
+// project pages are a separate file, fetched only when someone opens a project
+const ProjectPage = lazy(() => import('./components/ProjectPage').then((m) => ({ default: m.ProjectPage })));
+
+export default function App() {
+  const { theme, toggle } = useTheme();
+  const route = useRoute();
 
   return (
-    <div className="min-h-screen text-gray-900 selection:bg-blue-600 selection:text-white overflow-x-hidden custom-scrollbar bg-[#dfe3e8]">
-      <AnimatePresence>
-        {isLoading && (
-          <LoadingScreen onComplete={() => setIsLoading(false)} />
-        )}
-      </AnimatePresence>
-
-      <LivingBackground />
-      <ModernCursor />
-      
-      {!isLoading && (
-        <>
-          <Navbar />
-          <main className="relative z-10">
-            <Hero />
-            <About />
-            <TechStack />
-            <Projects />
-            <TechMarquee />
-            <Experience />
-            <Education />
-            <Certifications />
-            <Achievement />
-            <Contact />
-          </main>
-          <Footer />
-        </>
-      )}
-    </div>
+    <>
+      <ThemeToggle theme={theme} onToggle={toggle} />
+      <CommandMenu theme={theme} onToggleTheme={toggle} />
+      {route.page === 'project' ? <Suspense fallback={null}><ProjectPage slug={route.slug} /></Suspense> : <Home />}
+    </>
   );
 }
-
-export default App;

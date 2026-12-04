@@ -1,31 +1,85 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect x='20' y='20' width='60' height='60' rx='10' fill='%233b82f6' /%3E%3Crect x='35' y='35' width='30' height='30' rx='5' fill='white' /%3E%3Crect x='45' y='10' width='10' height='15' fill='%233b82f6' /%3E%3Crect x='45' y='75' width='10' height='15' fill='%233b82f6' /%3E%3Crect x='10' y='45' width='15' height='10' fill='%233b82f6' /%3E%3Crect x='75' y='45' width='15' height='10' fill='%233b82f6' /%3E%3C/svg%3E" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#3b82f6" />
-    
-    <title>Garv Agarwal | AI Automation Engineer</title>
-    <meta name="description" content="AI Automation Engineer, Data Scientist, and ERPNext Developer building intelligent automation systems and enterprise solutions." />
-    
-    <!-- Open Graph / Facebook -->
+    <title>Garv Agarwal · Data &amp; AI Engineer</title>
+    <meta name="description" content="Garv Agarwal is a Data &amp; AI Engineer who builds data pipelines, dashboards, machine-learning models and LLM tools. See his projects, experience and resume." />
+    <meta name="author" content="Garv Agarwal" />
+    <meta name="theme-color" content="#0b0b0c" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://garv999.github.io/Portfolio/" />
+
+    <!-- Link previews (LinkedIn, WhatsApp, Slack, X) -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://garvagarwal.me/" />
-    <meta property="og:title" content="Garv Agarwal | AI Automation Engineer" />
-    <meta property="og:description" content="AI Automation Engineer, Data Scientist, and ERPNext Developer building intelligent automation systems and enterprise solutions." />
-    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:url" content="https://garv999.github.io/Portfolio/" />
+    <meta property="og:title" content="Garv Agarwal · Data & AI Engineer" />
+    <meta property="og:description" content="Data pipelines, dashboards, machine-learning models and LLM tools. Projects, experience and resume." />
+    <meta property="og:image" content="https://garv999.github.io/Portfolio/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Garv Agarwal, Data &amp; AI Engineer" />
+    <meta property="og:site_name" content="Garv Agarwal" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Garv Agarwal · Data & AI Engineer" />
+    <meta name="twitter:description" content="Data pipelines, dashboards, machine-learning models and LLM tools. Projects, experience and resume." />
+    <meta name="twitter:image" content="https://garv999.github.io/Portfolio/og-image.png" />
 
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image" />
-    <meta property="twitter:url" content="https://garvagarwal.me/" />
-    <meta property="twitter:title" content="Garv Agarwal | AI Automation Engineer" />
-    <meta property="twitter:description" content="AI Automation Engineer, Data Scientist, and ERPNext Developer building intelligent automation systems and enterprise solutions." />
-    <meta property="twitter:image" content="/og-image.png" />
+    <!-- Profile details for search engines (schema.org) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://garv999.github.io/Portfolio/",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Garv Agarwal",
+          "jobTitle": "Data & AI Engineer",
+          "url": "https://garv999.github.io/Portfolio/",
+          "image": "https://garv999.github.io/Portfolio/og-image.png",
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Incirco Ventures LLP"
+          },
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Bennett University"
+          },
+          "knowsAbout": [
+            "Data analysis",
+            "Python",
+            "SQL",
+            "Power BI",
+            "Machine learning",
+            "Large language models",
+            "Data engineering",
+            "ETL pipelines"
+          ],
+          "sameAs": [
+            "https://www.linkedin.com/in/garv-agarwal-0273161b9/",
+            "https://github.com/garv999"
+          ]
+        }
+      }
+    </script>
 
+
+    <script>
+      // Apply the saved theme (or the device setting) before the page paints, so there is no flash.
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+        if ('IntersectionObserver' in window) document.documentElement.classList.add('reveal-on');
+      })();
+    </script>
   </head>
   <body>
     <div id="root"></div>
+    <noscript>This portfolio needs JavaScript. You can reach Garv at agarwalgarv494@gmail.com.</noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
