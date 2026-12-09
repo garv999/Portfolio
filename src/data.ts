@@ -65,8 +65,8 @@ export const projects: Project[] = [
     stack: 'React, RAG, machine learning',
     live: 'https://ai-flashcard-generator-six.vercel.app/',
     code: gh('ai-flashcard-generator'),
-    figure: { kind: 'image', src: flashcardImg, alt: 'AI Flashcard Generator dashboard with decks, mastery, daily goal, streak and the AI Coach', position: 'center top', thumb: [flashcardThumb, 960] },
-    caption: 'The live app. Study progress, goals and the forgetting-risk model run in the browser.',
+    figure: { kind: 'image', src: flashcardImg, alt: 'AI Flashcard Generator landing page with a 3D phone showing a flashcard', position: 'center top', thumb: [flashcardThumb, 960] },
+    caption: 'The live app’s landing page, with a 3D phone that spins as you scroll.',
     problem: "Flashcard apps schedule reviews with fixed rules and can't answer questions about your own material.",
     approach:
       'A **RAG tutor** splits each PDF into overlapping chunks, embeds them and retrieves the closest passages, then answers with **page-level citations**. A **logistic regression model written from scratch** scores every card’s forgetting risk from its review history.',
