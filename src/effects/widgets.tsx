@@ -9,7 +9,12 @@ export function MiniChart({ chart }: { chart: CardChart }) {
     // one cell per test, lighting up in order
     return (
       <div className={`mini${seen ? ' on' : ''}`} ref={ref}>
-        <div className="cells" role="img" aria-label={`${chart.passed} of ${chart.total} ${chart.label}`}>
+        <div
+          className="cells"
+          role="img"
+          aria-label={`${chart.passed} of ${chart.total} ${chart.label}`}
+          style={{ gridTemplateColumns: `repeat(${Math.ceil(chart.total / 4)}, 1fr)` }} // always 4 rows
+        >
           {Array.from({ length: chart.total }, (_, i) => (
             <i key={i} className={i < chart.passed ? 'pass' : ''} style={{ transitionDelay: `${i * 14}ms` }} />
           ))}

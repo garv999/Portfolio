@@ -55,7 +55,7 @@ export const projects: Project[] = [
   {
     slug: 'ai-flashcard-generator',
     featured: true,
-    chart: { kind: 'tests', label: 'tests passing in CI', passed: 76, total: 76 },
+    chart: { kind: 'tests', label: 'tests passing in CI', passed: 118, total: 118 },
     name: 'AI Flashcard Generator',
     summary: 'study app that turns notes and PDFs into flashcards and an AI tutor',
     year: '2026',
@@ -65,15 +65,15 @@ export const projects: Project[] = [
     stack: 'React, RAG, machine learning',
     live: 'https://ai-flashcard-generator-six.vercel.app/',
     code: gh('ai-flashcard-generator'),
-    figure: { kind: 'image', src: flashcardImg, alt: 'AI Flashcard Generator home screen', position: 'center top', cardPosition: '22% center', thumb: [flashcardThumb, 960] },
+    figure: { kind: 'image', src: flashcardImg, alt: 'AI Flashcard Generator dashboard with decks, mastery, daily goal, streak and the AI Coach', position: 'center top', thumb: [flashcardThumb, 960] },
     caption: 'The live app. Study progress, goals and the forgetting-risk model run in the browser.',
     problem: "Flashcard apps schedule reviews with fixed rules and can't answer questions about your own material.",
     approach:
       'A **RAG tutor** splits each PDF into overlapping chunks, embeds them and retrieves the closest passages, then answers with **page-level citations**. A **logistic regression model written from scratch** scores every card’s forgetting risk from its review history.',
     result:
-      'The model is evaluated with **ROC-AUC, PR-AUC, F1, Brier score and calibration** against the standard spaced-repetition baseline on identical reviews. The codebase ships with **76 automated tests** running in CI.',
+      'The model is evaluated with **ROC-AUC, PR-AUC, F1, Brier score and calibration** against the standard spaced-repetition baseline on identical reviews. The codebase ships with **118 automated tests** running in CI.',
     numbers: [
-      { value: '76', label: 'automated tests' },
+      { value: '118', label: 'automated tests' },
       { value: 'RAG', label: 'with page citations' },
       { value: '0', label: 'API keys exposed in the browser' },
     ],
